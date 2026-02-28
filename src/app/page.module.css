@@ -1,0 +1,12 @@
+.main {
+  display: flex;
+  flex-direction: column;
+  min-height: 75vh;
+  justify-content: center;
+  align-items: center;
+}
+
+.submit {
+  display: block;
+  margin: auto;
+}
